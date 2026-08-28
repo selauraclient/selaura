@@ -16,7 +16,7 @@ include("${CMAKE_BINARY_DIR}/cmake/CPM.cmake")
 CPMAddPackage(
         NAME fmt
         GITHUB_REPOSITORY fmtlib/fmt
-        GIT_TAG master
+        GIT_TAG 11.2.0
 )
 
 CPMAddPackage(
